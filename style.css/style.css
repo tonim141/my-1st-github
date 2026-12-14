@@ -1,0 +1,42 @@
+header{
+    width: 1000px;
+    height: 700px; 
+    background-color: rgb(7, 7, 79);
+    background-image: url(/for\ img/);
+}
+.t1{
+    text-align: center;
+    
+}
+div{
+    text-decoration: underline;
+}
+.t2{
+    margin: 100px ;
+    text-align: right;
+    border: solid;
+    border-radius: 20px;
+    display: none;
+    
+}
+.t3{
+    visibility: hidden;
+    }
+.t4 li{
+    display: inline ;
+}
+.t5{
+    
+    color: aqua;
+    display: block;
+    height: 10px;
+    width: 30px;
+    text-align: center;
+
+}
+header{
+    height: 2000px;
+    width: 1000px;
+    background-color: black;
+    background-image: url(for\ img/);
+}
